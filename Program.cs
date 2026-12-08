@@ -1,10 +1,6 @@
-﻿string name = "Aadarsha";
-char letter = 'A';
-int age = 22;
-decimal height = 5.7m;
-bool isStudent = false;
-Console.WriteLine("Name: " + name);
-Console.WriteLine("Letter: " + letter);
-Console.WriteLine("Age: " + age);
-Console.WriteLine("Height: " + height);
-Console.WriteLine("Is Student: " + isStudent);
+﻿string name;
+int count;
+count = 5;
+name = "Aadarsha";
+Console.WriteLine(name);
+Console.WriteLine(count + 1);
