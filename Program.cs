@@ -1,8 +1,6 @@
-﻿var name = "Aadarsha";
-var age = 25;
-var height = 5.7M;
-var isStudent = true;
-Console.WriteLine($"Name: {name}");
-Console.WriteLine($"Age: {age}");
-Console.WriteLine($"Height: {height}");
-Console.WriteLine($"Is Student: {isStudent}");
+﻿int a = 7;
+int b = 3;
+Console.WriteLine(a / b);
+decimal c = 7M;
+decimal d = 3M;
+Console.WriteLine(c/d);
