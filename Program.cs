@@ -1,3 +1,6 @@
-﻿for(int i = 0; i < 5; i++) {
-    Console.WriteLine(i);
+﻿int health = 3;
+
+while (health > 0) {
+    Console.WriteLine("Player alive, Health: " + health);
+    health--;
 }
