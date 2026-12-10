@@ -1,6 +1,7 @@
-﻿int health = 3;
+﻿int attempts = 0;
 
-while (health > 0) {
-    Console.WriteLine("Player alive, Health: " + health);
-    health--;
+do {
+    attempts++;
+    Console.WriteLine($"Attempt number: {attempts}");
 }
+while (attempts < 5);
