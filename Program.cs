@@ -1,3 +1,3 @@
-﻿using MathUtilities;
+﻿using calc = MathUtilities.Calculator;
 
-Console.WriteLine(Calculator.Add(5, 3));
+Console.WriteLine(calc.Add(5, 3));
