@@ -1,6 +1,3 @@
-﻿using System.Text;
+﻿using MathUtilities;
 
-StringBuilder builder = new StringBuilder();
-builder.Append("Hello, ");
-builder.Append("world!");
-Console.WriteLine(builder.ToString());
+Console.WriteLine(Calculator.Add(5, 3));
