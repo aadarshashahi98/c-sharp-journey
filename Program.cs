@@ -1,10 +1,8 @@
-﻿string message = "Find what is (inside the parentheses)";
+﻿Random random = new Random();
+int current = 0;
 
-int openingPosition = message.IndexOf('(');
-int closingPosition = message.IndexOf(')');
-
-// Console.WriteLine(openingPosition);
-// Console.WriteLine(closingPosition);
-
-int length = closingPosition - openingPosition;
-Console.WriteLine(message.Substring(openingPosition, length));
+do
+{
+    current = random.Next(1, 11);
+    Console.WriteLine(current);
+} while (current != 7);
