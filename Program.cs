@@ -1,12 +1,4 @@
-﻿public class Program
-{
-    public static void Main()
-    {
-        IAnimal dog = new Dog();
-        IAnimal cat = new Cat();
-        
-        AnimalSound animalSound = new AnimalSound();
-        animalSound.MakeAnimalSound(dog); // Output: Woof!
-        animalSound.MakeAnimalSound(cat); // Output: Meow!
-    }
-}
+﻿string first = "Hello";
+string second = "World";
+string result = string.Format("{0} {1}!", first, second);
+Console.WriteLine(result);
